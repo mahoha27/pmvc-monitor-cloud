@@ -26715,12 +26715,12 @@
   "last_run_date": "2026-12-06",
   "last_daily_sent_date": "2026-12-06",
   "last_daily_sent_at": "2026-12-06T14:55:23.175028",
-  "last_weekly_sent_date": "2026-11-29",
-  "last_weekly_sent_at": "2026-11-29T22:27:50.113817",
+  "last_weekly_sent_date": "2026-12-06",
+  "last_weekly_sent_at": "2026-12-06T22:40:44.708742",
   "last_weekly_snapshot": {
     "niche_priced": 0,
     "niche_imminent": 0,
     "niche_pipeline": 0,
-    "withdrawn": 4
+    "withdrawn": 9
   }
 }
