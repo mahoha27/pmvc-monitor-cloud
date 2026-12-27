@@ -27916,12 +27916,12 @@
   "last_run_date": "2026-12-27",
   "last_daily_sent_date": "2026-12-27",
   "last_daily_sent_at": "2026-12-27T12:23:58.546142",
-  "last_weekly_sent_date": "2026-12-20",
-  "last_weekly_sent_at": "2026-12-20T19:46:45.482847",
+  "last_weekly_sent_date": "2026-12-27",
+  "last_weekly_sent_at": "2026-12-27T20:20:17.608412",
   "last_weekly_snapshot": {
     "niche_priced": 0,
     "niche_imminent": 0,
     "niche_pipeline": 0,
-    "withdrawn": 4
+    "withdrawn": 1
   }
 }
